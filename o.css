@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #F8F1E7;
+    color: black;
+  padding-bottom: 70px; /* ensures footer is visible above sticky nav */
+}
+@font-face{
+    font-family: 'FlameBold';
+    src: url(fonts/flame/flame-bold.otf);
+}
+
+
+
+
+
+
+/* navbar started */
+.bk-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff3df;
+    padding: 10px 15px;
+    border-bottom: 2px solid #e4cfb1;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+  
+  .nav-left, .nav-center, .nav-right {
+    display: flex;
+    align-items: center;
+    
+  }
+  
+  .nav-left .menu-icon i {
+    font-size: 20px;
+    color: #5e2a00;
+    cursor: pointer;
+  }
+  
+  .nav-center {
+    flex: 1;
+    justify-content: center;
+  }
+  
+  .logo-text {
+    font-size: 1.9rem;
+    
+    font-family: FlameBold ;
+    color: #5e2a00;
+  }
+  
+  .nav-right {
+    gap: 12px;
+  }
+  
+  .nav-right i {
+    font-size: 18px;
+    color: #5e2a00;
+  }
+  
+  .cart-button {
+    border: 1px solid gray;
+    color: gray;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;  
+    cursor: pointer;
+  }
+
+
+  /* content started */
+.class{
+    display: flex;
+    justify-content: center;
+}
+
+.li{
+    display: flex;
+    justify-content: space-around;
+    gap: 40rem;
+    list-style: none;
+    padding: 60px;
+    margin: 0;
+    font-size: 2rem;
+    
+}
+
+.menu{
+    text-decoration: none;
+    font-family: "Flamebold";
+    color: #5e2a00;
+}
+
+.recents{
+
+    text-decoration: none;
+    font-family: "Flamebold";
+    color: #5e2a00;
+
+}
+
+.fav{
+    text-decoration: none;
+    font-family: "Flamebold";
+    color: #5e2a00;
+}
+
+
+
+.mapselect{
+    text-align: center;
+
+}
+
+.map{
+    color: #5e2a00;
+    font-family: 'Flamebold';
+    font-size: 1.9rem;
+}
+
+.select{
+    color: #5e2a00;
+}
+  /* content ended */
+
+
+  /* button started */
+
+  .button1 button {
+    border: none;             /* remove default border (the “bracket”) */
+    border-radius: 20px;       /* round the corners – increase for more curve */
+    padding:  10px 20px;       /* spacing inside the button */
+    background-color: #e31837;/* Burger-King red */
+    cursor: pointer;          /* pointer on hover */
+  }
+  
+  .button1 button:hover {
+    background-color: #b5142b; /* darker on hover */
+  }
+  
+  .button1 button a {
+    text-decoration: none;    /* remove underline from the link text */
+    color: white;             /* text color */
+    display: inline-block;
+    font-family: 'Times New Roman', Times, serif; 
+  }
+  
+
+  /* button ended */
+
+  
+/* ----- Bottom Sticky Nav ----- */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #F8F1E7;        /* Burger King dark brown */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0.4rem 0;
+    border-top: 2px solid #2d1208;
+    z-index: 999;               /* keeps it above content */
+  }
+  
+  .bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #2d1208;                /* white text */
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: color 0.2s ease;
+  }
+  
+  .bottom-nav a:hover {
+    color: #f8c400;             /* highlight on hover */
+  }
+  
+  .bottom-nav img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 0.25rem;
+  }
+  
+  
+  .footer{
+  padding: 20px;
+  background-color: #502314;
+  color: white;
+  text-align: center;
+}
+
+.link{
+color: white;
+}
+
+  
+  
+  
+
+    

@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+  background-color: #F8F1E7;
+  color: black;
+  padding-bottom: 70px; /* ensures footer is visible above sticky nav */
+}
+@font-face{
+    font-family: 'FlameBold';
+    src: url(fonts/flame/flame-bold.otf);
+}
+
+/* navbar started */
+.bk-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff3df;
+  padding: 10px 15px;
+  border-bottom: 2px solid #e4cfb1;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.nav-left, .nav-center, .nav-right {
+  display: flex;
+  align-items: center;
+  
+}
+
+.nav-left .menu-icon i {
+  font-size: 20px;
+  color: #5e2a00;
+  cursor: pointer;
+}
+
+.nav-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.logo-text {
+  font-size: 1.9rem;
+  
+  font-family: FlameBold ;
+  color: #5e2a00;
+}
+
+.nav-right {
+  gap: 12px;
+}
+
+.nav-right i {
+  font-size: 18px;
+  color: #5e2a00;
+}
+
+.cart-button {
+  border: 1px solid gray;
+  color: gray;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;  
+  cursor: pointer;
+}
+
+/* navbar ended */
+
+/* container started */
+
+.main-container{
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    min-height: 400px;
+}
+
+.left-text{
+    flex: 1;
+    padding-left: 20px;
+    ;
+}
+
+.left-text h1{
+    font-size: 3rem;
+    color: #4a2c1b;
+    margin-bottom: 20px;
+    font-family: 'FlameBold'
+}
+
+.left-text button{
+    padding: 14px 50px;
+    margin-right: 10px;
+    margin: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 20px;
+    
+    cursor: pointer;
+    background-color: #e4002b;
+    color: white;
+    /* font-family: 'FlameBold'         */
+}
+
+.right-image{
+    flex: 1;
+    text-align: center;
+}
+
+.right-image img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+@media(max-width:948px){
+    .cart-button{
+        display: none;
+    }
+    
+}
+
+@media(max-width:257px){
+    .user-icon{
+        display: none;
+    }
+    
+}
+
+
+.download-section {
+  padding: 4rem 1rem;
+  background: #f5eee4;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+/* Phone / QR */
+.phone-box img {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+}
+
+/* Text + Buttons */
+.text-box {
+  max-width: 500px;
+  text-align: center;
+}
+
+.text-box h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #4c1f07; /* dark brown */
+  margin-bottom: 1.5rem;
+  font-family: 'FlameBold';
+}
+
+.store-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.store-buttons img {
+  height: 50px;
+}
+
+.legal {
+  font-size: 0.9rem;
+  color: #6b3d1f; /* medium brown */
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Responsive tweak */
+@media (min-width: 768px) {
+  .container {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  .text-box {
+    text-align: left;
+  }
+}
+
+.footer{
+  padding: 20px;
+  background-color: #502314;
+  color: white;
+  text-align: center;
+}
+
+.link{
+color: white;
+}
+
+
+
+/* container endes */
+
+
+/* ----- Bottom Sticky Nav ----- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #F8F1E7;        /* Burger King dark brown */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-top: 2px solid #2d1208;
+  z-index: 999;               /* keeps it above content */
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #2d1208;                /* white text */
+  font-size: 0.8rem;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.bottom-nav a:hover {
+  color: #f8c400;             /* highlight on hover */
+}
+
+.bottom-nav img {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 0.25rem;
+}
+
+
+
+
+
